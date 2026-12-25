@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "carmesim:cafe",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 24,
+  "separation": 8,
+  "salt": 51827364,
+  "exclusion_zone": {
+   "other_set": "carmesim:cidade",
+   "chunk_count": 6
+  }
+ }
+}

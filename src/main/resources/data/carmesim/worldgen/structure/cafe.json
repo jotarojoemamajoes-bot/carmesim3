@@ -1,0 +1,7 @@
+{
+ "type": "carmesim:cafe",
+ "biomes": "#carmesim:has_building",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {}
+}

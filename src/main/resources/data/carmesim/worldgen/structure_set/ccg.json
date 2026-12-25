@@ -1,0 +1,18 @@
+{
+ "structures": [
+  {
+   "structure": "carmesim:ccg",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 24,
+  "separation": 8,
+  "salt": 19283746,
+  "exclusion_zone": {
+   "other_set": "carmesim:cidade",
+   "chunk_count": 6
+  }
+ }
+}
